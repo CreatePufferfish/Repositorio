@@ -1,0 +1,248 @@
+{
+  "uuid": "77fcb98c-7faf-3dc8-8095-81ba0a63f778",
+  "starterPrompted": true,
+  "starterLocked": false,
+  "starterSelected": true,
+  "starterUUID": "1c9c2cd7-f624-41ce-acb0-db7d73626cd1",
+  "keyItems": [],
+  "battleTheme": "cobblemon:battle.pvp.default",
+  "extraData": {},
+  "advancementData": {
+    "totalCaptureCount": 34,
+    "totalEggsCollected": 0,
+    "totalEggsHatched": 16,
+    "totalEvolvedCount": 10,
+    "totalBattleVictoryCount": 115,
+    "totalPvPBattleVictoryCount": 0,
+    "totalPvWBattleVictoryCount": 111,
+    "totalPvNBattleVictoryCount": 4,
+    "totalShinyCaptureCount": 4,
+    "totalTradedCount": 6,
+    "totalTypeCaptureCounts": {
+      "fire": 6,
+      "water": 5,
+      "electric": 4,
+      "fighting": 3,
+      "ghost": 2,
+      "dragon": 4,
+      "normal": 4,
+      "flying": 3,
+      "grass": 3,
+      "rock": 3,
+      "fairy": 3,
+      "steel": 1,
+      "ground": 2,
+      "psychic": 2,
+      "ice": 1
+    },
+    "totalDefeatedCounts": {
+      "cobblemon:combee": 3,
+      "cobblemon:metapod": 1,
+      "cobblemon:purrloin": 1,
+      "cobblemon:rockruff": 2,
+      "cobblemon:bonsly": 1,
+      "cobblemon:pidove": 1,
+      "cobblemon:gible": 1,
+      "cobblemon:fletchling": 2,
+      "cobblemon:torkoal": 1,
+      "cobblemon:fennekin": 1,
+      "cobblemon:barbaracle": 1,
+      "cobblemon:purugly": 5,
+      "cobblemon:seismitoad": 1,
+      "cobblemon:slowbro": 1,
+      "cobblemon:lycanroc": 1,
+      "cobblemon:comfey": 2,
+      "cobblemon:wormadam": 1,
+      "cobblemon:perrserker": 1,
+      "cobblemon:irontreads": 2,
+      "cobblemon:herdier": 1,
+      "cobblemon:bouffalant": 3,
+      "cobblemon:granbull": 1,
+      "cobblemon:basculin": 3,
+      "cobblemon:spinda": 1,
+      "cobblemon:cyclizar": 1,
+      "cobblemon:tandemaus": 1,
+      "cobblemon:baltoy": 1,
+      "cobblemon:orbeetle": 1,
+      "cobblemon:spidops": 2,
+      "cobblemon:mudsdale": 1,
+      "cobblemon:castform": 1,
+      "cobblemon:braviary": 1,
+      "cobblemon:ironthorns": 2,
+      "cobblemon:zangoose": 2,
+      "cobblemon:drifblim": 1,
+      "cobblemon:ponyta": 1,
+      "cobblemon:gimmighoul": 2,
+      "cobblemon:tauros": 1,
+      "cobblemon:dachsbun": 2,
+      "cobblemon:carvanha": 1,
+      "cobblemon:oricorio": 4,
+      "cobblemon:eevee": 1,
+      "cobblemon:ninjask": 2,
+      "cobblemon:medicham": 1,
+      "cobblemon:delcatty": 1,
+      "cobblemon:fletchinder": 1,
+      "cobblemon:pachirisu": 1,
+      "cobblemon:chespin": 1,
+      "cobblemon:malamar": 1,
+      "cobblemon:dubwool": 1,
+      "cobblemon:greedent": 1,
+      "cobblemon:komala": 1,
+      "cobblemon:gurdurr": 1,
+      "cobblemon:miltank": 1,
+      "cobblemon:fearow": 1
+    },
+    "aspectsCollected": {
+      "cobblemon:charmeleon": [
+        "male"
+      ],
+      "cobblemon:frogadier": [
+        "male"
+      ],
+      "cobblemon:squirtle": [
+        "male"
+      ],
+      "cobblemon:wartortle": [
+        "male"
+      ],
+      "cobblemon:pikachu": [
+        "female",
+        "libre",
+        "male"
+      ],
+      "cobblemon:riolu": [
+        "male"
+      ],
+      "cobblemon:shuppet": [
+        "male"
+      ],
+      "cobblemon:goomy": [
+        "male",
+        "region-bias-hisui"
+      ],
+      "cobblemon:marshadow": [
+        "genderless"
+      ],
+      "cobblemon:druddigon": [
+        "male"
+      ],
+      "cobblemon:pidove": [
+        "shiny",
+        "male"
+      ],
+      "cobblemon:dipplin": [
+        "female"
+      ],
+      "cobblemon:hydrapple": [
+        "female"
+      ],
+      "cobblemon:rockruff": [
+        "male",
+        "midday-form"
+      ],
+      "cobblemon:chimchar": [
+        "female"
+      ],
+      "cobblemon:magikarp": [
+        "female",
+        "magikarp-jump-standard",
+        "gyarados-eye-color-red",
+        "shiny",
+        "male",
+        "gyarados-eye-color-purple"
+      ],
+      "cobblemon:lycanroc": [
+        "male",
+        "dusk-form",
+        "midnight-form"
+      ],
+      "cobblemon:ditto": [
+        "genderless"
+      ],
+      "cobblemon:ironthorns": [
+        "genderless"
+      ],
+      "cobblemon:eevee": [
+        "male"
+      ],
+      "cobblemon:tinkaton": [
+        "female"
+      ],
+      "cobblemon:gyarados": [
+        "female",
+        "magikarp-jump-standard",
+        "gyarados-eye-color-red",
+        "shiny",
+        "male",
+        "gyarados-eye-color-purple"
+      ],
+      "cobblemon:torchic": [
+        "male"
+      ],
+      "cobblemon:monferno": [
+        "female"
+      ],
+      "cobblemon:combusken": [
+        "male"
+      ],
+      "cobblemon:poliwag": [
+        "shiny",
+        "female"
+      ],
+      "cobblemon:throh": [
+        "male"
+      ],
+      "cobblemon:fuecoco": [
+        "male"
+      ],
+      "cobblemon:lucario": [
+        "male",
+        "no-costume"
+      ],
+      "cobblemon:gible": [
+        "female"
+      ],
+      "cobblemon:rapidash": [
+        "female",
+        "galarian"
+      ],
+      "cobblemon:golem": [
+        "male"
+      ],
+      "cobblemon:gabite": [
+        "female"
+      ],
+      "cobblemon:ralts": [
+        "male"
+      ],
+      "cobblemon:lapras": [
+        "female"
+      ],
+      "cobblemon:cyndaquil": [
+        "male"
+      ],
+      "cobblemon:kilowattrel": [
+        "female"
+      ],
+      "cobblemon:froakie": [
+        "male"
+      ],
+      "cobblemon:rowlet": [
+        "male"
+      ],
+      "cobblemon:gengar": [
+        "female"
+      ],
+      "cobblemon:toedscool": [
+        "male"
+      ],
+      "cobblemon:scorbunny": [
+        "male"
+      ],
+      "cobblemon:glameow": [
+        "shiny",
+        "female"
+      ]
+    }
+  }
+}

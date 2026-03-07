@@ -1,0 +1,191 @@
+{
+  "uuid": "0095057f-b0f1-35f0-92b7-7c2b5a2b86fe",
+  "starterPrompted": true,
+  "starterLocked": false,
+  "starterSelected": true,
+  "starterUUID": "a2f89dd0-6646-4ec8-976a-7bf0ceb8f094",
+  "keyItems": [],
+  "battleTheme": "cobblemon:battle.pvp.default",
+  "extraData": {},
+  "advancementData": {
+    "totalCaptureCount": 26,
+    "totalEggsCollected": 0,
+    "totalEggsHatched": 0,
+    "totalEvolvedCount": 8,
+    "totalBattleVictoryCount": 85,
+    "totalPvPBattleVictoryCount": 0,
+    "totalPvWBattleVictoryCount": 80,
+    "totalPvNBattleVictoryCount": 5,
+    "totalShinyCaptureCount": 0,
+    "totalTradedCount": 2,
+    "totalTypeCaptureCounts": {
+      "ground": 4,
+      "rock": 5,
+      "grass": 4,
+      "poison": 3,
+      "steel": 2,
+      "ghost": 3,
+      "normal": 3,
+      "bug": 1,
+      "fighting": 2,
+      "flying": 1,
+      "electric": 2,
+      "water": 5,
+      "ice": 1,
+      "dragon": 3,
+      "psychic": 1,
+      "fire": 2
+    },
+    "totalDefeatedCounts": {
+      "cobblemon:meowth": 1,
+      "cobblemon:lillipup": 1,
+      "cobblemon:larvitar": 1,
+      "cobblemon:voltorb": 1,
+      "cobblemon:hoppip": 1,
+      "cobblemon:arrokuda": 1,
+      "cobblemon:remoraid": 1,
+      "cobblemon:tentacool": 1,
+      "cobblemon:vulpix": 2,
+      "cobblemon:skitty": 1,
+      "cobblemon:marill": 7,
+      "cobblemon:cufant": 1,
+      "cobblemon:fraxure": 1,
+      "cobblemon:magikarp": 1,
+      "cobblemon:poliwag": 3,
+      "cobblemon:rockruff": 1,
+      "cobblemon:aron": 1,
+      "cobblemon:psyduck": 1,
+      "cobblemon:shuppet": 1,
+      "cobblemon:skiddo": 1,
+      "cobblemon:torkoal": 1,
+      "cobblemon:ponyta": 1,
+      "cobblemon:squirtle": 1,
+      "cobblemon:stonjourner": 1,
+      "cobblemon:gurdurr": 1,
+      "cobblemon:poliwhirl": 1,
+      "cobblemon:swellow": 1,
+      "cobblemon:qwilfish": 1,
+      "cobblemon:veluza": 1,
+      "cobblemon:mantine": 1,
+      "cobblemon:barraskewda": 1,
+      "cobblemon:haxorus": 1,
+      "cobblemon:mabosstiff": 1,
+      "cobblemon:basculin": 1,
+      "cobblemon:onix": 1,
+      "cobblemon:gogoat": 1,
+      "cobblemon:staravia": 1,
+      "cobblemon:durant": 1,
+      "cobblemon:zangoose": 1,
+      "cobblemon:purugly": 3,
+      "cobblemon:persian": 1,
+      "cobblemon:ironthorns": 1,
+      "cobblemon:rhyhorn": 1,
+      "cobblemon:mankey": 1
+    },
+    "aspectsCollected": {
+      "cobblemon:rhyhorn": [
+        "female"
+      ],
+      "cobblemon:oddish": [
+        "male"
+      ],
+      "cobblemon:honedge": [
+        "male"
+      ],
+      "cobblemon:deerling": [
+        "male",
+        "spring",
+        "autumn"
+      ],
+      "cobblemon:heracross": [
+        "female"
+      ],
+      "cobblemon:aron": [
+        "female"
+      ],
+      "cobblemon:haunter": [
+        "female"
+      ],
+      "cobblemon:skiploom": [
+        "female"
+      ],
+      "cobblemon:gloom": [
+        "male"
+      ],
+      "cobblemon:elekid": [
+        "male"
+      ],
+      "cobblemon:lapras": [
+        "male"
+      ],
+      "cobblemon:oshawott": [
+        "male"
+      ],
+      "cobblemon:dreepy": [
+        "female"
+      ],
+      "cobblemon:exeggcute": [
+        "female",
+        "region-bias-alola"
+      ],
+      "cobblemon:torchic": [
+        "male"
+      ],
+      "cobblemon:riolu": [
+        "male"
+      ],
+      "cobblemon:larvitar": [
+        "male"
+      ],
+      "cobblemon:ironthorns": [
+        "genderless"
+      ],
+      "cobblemon:exeggutor": [
+        "female",
+        "alolan"
+      ],
+      "cobblemon:froakie": [
+        "male"
+      ],
+      "cobblemon:graveler": [
+        "female"
+      ],
+      "cobblemon:gible": [
+        "female"
+      ],
+      "cobblemon:frogadier": [
+        "male"
+      ],
+      "cobblemon:wartortle": [
+        "male"
+      ],
+      "cobblemon:ditto": [
+        "genderless"
+      ],
+      "cobblemon:electabuzz": [
+        "male"
+      ],
+      "cobblemon:charmeleon": [
+        "male"
+      ],
+      "cobblemon:gengar": [
+        "female"
+      ],
+      "cobblemon:charizard": [
+        "male"
+      ],
+      "cobblemon:golem": [
+        "female"
+      ],
+      "cobblemon:munchlax": [
+        "male"
+      ],
+      "cobblemon:axew": [
+        "female"
+      ],
+      "cobblemon:ironmoth": [
+        "genderless"
+      ]
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "uuid": "950901ea-be01-3998-a99d-f1b00edb8d7e",
+  "starterPrompted": true,
+  "starterLocked": false,
+  "starterSelected": true,
+  "starterUUID": "7788e181-0456-4887-8d34-6931a1b69c24",
+  "keyItems": [],
+  "battleTheme": "cobblemon:battle.pvp.default",
+  "extraData": {},
+  "advancementData": {
+    "totalCaptureCount": 14,
+    "totalEggsCollected": 0,
+    "totalEggsHatched": 0,
+    "totalEvolvedCount": 5,
+    "totalBattleVictoryCount": 38,
+    "totalPvPBattleVictoryCount": 0,
+    "totalPvWBattleVictoryCount": 31,
+    "totalPvNBattleVictoryCount": 7,
+    "totalShinyCaptureCount": 3,
+    "totalTradedCount": 4,
+    "totalTypeCaptureCounts": {
+      "rock": 3,
+      "electric": 3,
+      "ground": 1,
+      "water": 2,
+      "dragon": 1,
+      "flying": 2,
+      "fighting": 2,
+      "normal": 2,
+      "fire": 1,
+      "psychic": 1
+    },
+    "totalDefeatedCounts": {
+      "cobblemon:trubbish": 1,
+      "cobblemon:yamper": 3,
+      "cobblemon:fidough": 1,
+      "cobblemon:rolycoly": 1,
+      "cobblemon:glameow": 1,
+      "cobblemon:carkol": 1,
+      "cobblemon:tornadus": 1,
+      "cobblemon:gimmighoul": 3,
+      "cobblemon:voltorb": 1,
+      "cobblemon:ditto": 1,
+      "cobblemon:rhyhorn": 1,
+      "cobblemon:maractus": 1,
+      "cobblemon:wormadam": 2,
+      "cobblemon:charjabug": 1,
+      "cobblemon:pyroar": 1,
+      "cobblemon:falinks": 1
+    },
+    "aspectsCollected": {
+      "cobblemon:lycanroc": [
+        "female",
+        "midnight-form",
+        "midday-form"
+      ],
+      "cobblemon:minun": [
+        "shiny",
+        "male"
+      ],
+      "cobblemon:frogadier": [
+        "male"
+      ],
+      "cobblemon:geodude": [
+        "male"
+      ],
+      "cobblemon:graveler": [
+        "male"
+      ],
+      "cobblemon:golem": [
+        "male"
+      ],
+      "cobblemon:gyarados": [
+        "female",
+        "magikarp-jump-standard",
+        "gyarados-eye-color-red"
+      ],
+      "cobblemon:magikarp": [
+        "female",
+        "magikarp-jump-standard",
+        "gyarados-eye-color-red"
+      ],
+      "cobblemon:altaria": [
+        "male"
+      ],
+      "cobblemon:cramorant": [
+        "shiny",
+        "male"
+      ],
+      "cobblemon:riolu": [
+        "male"
+      ],
+      "cobblemon:ditto": [
+        "genderless"
+      ],
+      "cobblemon:shinx": [
+        "female"
+      ],
+      "cobblemon:pikachu": [
+        "female",
+        "libre"
+      ],
+      "cobblemon:luxio": [
+        "female"
+      ],
+      "cobblemon:bidoof": [
+        "shiny",
+        "male"
+      ],
+      "cobblemon:raboot": [
+        "male"
+      ],
+      "cobblemon:medicham": [
+        "male"
+      ],
+      "cobblemon:gengar": [
+        "female"
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+2026/02/16 18:40:58 logtail started
+2026/02/16 18:40:58 Program starting: v1.80.2-t62b8bf6a0-g3c35ee987, Go 1.23.5: []string{"./tailscaled"}
+2026/02/16 18:40:58 LogID: 11d0dceeafdf4316d142e71be8dfb32de85cc6204aba7c615dfd8d42d3419f8e
+2026/02/16 18:40:58 logpolicy: using system state directory "/var/lib/tailscale"
+2026/02/16 18:40:58 dns: resolvedIsActuallyResolver error: resolv.conf doesn't point to systemd-resolved; points to [127.0.0.53 168.63.129.16]
+2026/02/16 18:40:58 dns: [rc=resolved resolved=not-in-use ret=direct]
+2026/02/16 18:40:58 dns: using "direct" mode
+2026/02/16 18:40:58 dns: using *dns.directManager
+2026/02/16 18:40:58 dns: inotify addwatch: context canceled
+2026/02/16 18:40:58 wgengine.NewUserspaceEngine(tun "tailscale0") ...
+2026/02/16 18:40:58 dns: resolvedIsActuallyResolver error: resolv.conf doesn't point to systemd-resolved; points to [127.0.0.53 168.63.129.16]
+2026/02/16 18:40:58 dns: [rc=resolved resolved=not-in-use ret=direct]
+2026/02/16 18:40:58 dns: using "direct" mode
+2026/02/16 18:40:58 dns: using *dns.directManager
+2026/02/16 18:40:58 link state: interfaces.State{defaultRoute=eth0 ifs={docker0:[172.17.0.1/16] eth0:[10.0.2.29/16 llu6]} v4=true v6=false}
+2026/02/16 18:40:58 onPortUpdate(port=44669, network=udp6)
+2026/02/16 18:40:58 router: using firewall mode pref 
+2026/02/16 18:40:58 router: default choosing iptables
+2026/02/16 18:40:58 router: netfilter running in iptables mode v6 = true, v6filter = true, v6nat = true
+2026/02/16 18:40:58 onPortUpdate(port=44584, network=udp4)
+2026/02/16 18:40:58 magicsock: disco key = d:a196d2d036d284bd
+2026/02/16 18:40:58 Creating WireGuard device...
+2026/02/16 18:40:58 Bringing WireGuard device up...
+2026/02/16 18:40:58 external route: up
+2026/02/16 18:40:58 Bringing router up...
+2026/02/16 18:40:58 Clearing router settings...
+2026/02/16 18:40:58 Starting network monitor...
+2026/02/16 18:40:58 Engine created.
+2026/02/16 18:40:58 pm: using backend prefs for "profile-6377": Prefs{ra=false dns=true want=true routes=[] statefulFiltering=false nf=on update=check Persist{o=, n=[9b43B] u="22pierrr@gmail.com"}}
+2026/02/16 18:40:58 logpolicy: using system state directory "/var/lib/tailscale"
+2026/02/16 18:40:58 monitor: ip rule deleted: {Family:2 DstLength:0 SrcLength:0 Tos:0 Table:254 Protocol:0 Scope:0 Type:1 Flags:0 Attributes:{Dst:<nil> Src:<nil> Gateway:<nil> OutIface:0 Priority:5210 Table:254 Mark:16711680 Pref:<nil> Expires:<nil> Metrics:<nil> Multipath:[]}}
+2026/02/16 18:40:58 monitor: ip rule deleted: {Family:2 DstLength:0 SrcLength:0 Tos:0 Table:253 Protocol:0 Scope:0 Type:1 Flags:0 Attributes:{Dst:<nil> Src:<nil> Gateway:<nil> OutIface:0 Priority:5230 Table:253 Mark:16711680 Pref:<nil> Expires:<nil> Metrics:<nil> Multipath:[]}}
+2026/02/16 18:40:58 monitor: ip rule deleted: {Family:2 DstLength:0 SrcLength:0 Tos:0 Table:0 Protocol:0 Scope:0 Type:7 Flags:0 Attributes:{Dst:<nil> Src:<nil> Gateway:<nil> OutIface:0 Priority:5250 Table:0 Mark:16711680 Pref:<nil> Expires:<nil> Metrics:<nil> Multipath:[]}}
+2026/02/16 18:40:58 got LocalBackend in 33ms
+2026/02/16 18:40:58 Start
+2026/02/16 18:40:58 monitor: ip rule deleted: {Family:2 DstLength:0 SrcLength:0 Tos:0 Table:52 Protocol:0 Scope:0 Type:1 Flags:0 Attributes:{Dst:<nil> Src:<nil> Gateway:<nil> OutIface:0 Priority:5270 Table:52 Mark:0 Pref:<nil> Expires:<nil> Metrics:<nil> Multipath:[]}}
+2026/02/16 18:40:58 monitor: [unexpected] network state changed, but stringification didn't: interfaces.State{defaultRoute=eth0 ifs={docker0:[172.17.0.1/16] eth0:[10.0.2.29/16 llu6]} v4=true v6=false}
+2026/02/16 18:40:58 Backend: logs: be:11d0dceeafdf4316d142e71be8dfb32de85cc6204aba7c615dfd8d42d3419f8e fe:
+2026/02/16 18:40:58 control: client.Login(0)
+2026/02/16 18:40:58 monitor: [unexpected] old: {"InterfaceIPs":{"docker0":["172.17.0.1/16"],"eth0":["10.0.2.29/16","fe80::6245:bdff:febf:583d/64"],"lo":["127.0.0.1/8","::1/128"]},"Interface":{"docker0":{"Index":3,"MTU":1500,"Name":"docker0","HardwareAddr":"AkLeYd2v","Flags":19,"AltAddrs":null,"Desc":""},"eth0":{"Index":2,"MTU":1500,"Name":"eth0","HardwareAddr":"YEW9v1g9","Flags":51,"AltAddrs":null,"Desc":""},"lo":{"Index":1,"MTU":65536,"Name":"lo","HardwareAddr":null,"Flags":37,"AltAddrs":null,"Desc":""}},"HaveV6":false,"HaveV4":true,"IsExpensive":false,"DefaultRouteInterface":"eth0","HTTPProxy":"","PAC":""}
+2026/02/16 18:40:58 monitor: [unexpected] new: {"InterfaceIPs":{"docker0":["172.17.0.1/16"],"eth0":["10.0.2.29/16","fe80::6245:bdff:febf:583d/64"],"lo":["127.0.0.1/8","::1/128"],"tailscale0":["fe80::5ec0:d09d:5107:6c79/64"]},"Interface":{"docker0":{"Index":3,"MTU":1500,"Name":"docker0","HardwareAddr":"AkLeYd2v","Flags":19,"AltAddrs":null,"Desc":""},"eth0":{"Index":2,"MTU":1500,"Name":"eth0","HardwareAddr":"YEW9v1g9","Flags":51,"AltAddrs":null,"Desc":""},"lo":{"Index":1,"MTU":65536,"Name":"lo","HardwareAddr":null,"Flags":37,"AltAddrs":null,"Desc":""},"tailscale0":{"Index":12,"MTU":1280,"Name":"tailscale0","HardwareAddr":null,"Flags":57,"AltAddrs":null,"Desc":""}},"HaveV6":false,"HaveV4":true,"IsExpensive":false,"DefaultRouteInterface":"eth0","HTTPProxy":"","PAC":""}
+2026/02/16 18:40:58 control: doLogin(regen=false, hasUrl=false)
+2026/02/16 18:40:58 LinkChange: major, rebinding. New state: interfaces.State{defaultRoute=eth0 ifs={docker0:[172.17.0.1/16] eth0:[10.0.2.29/16 llu6]} v4=true v6=false}
+2026/02/16 18:40:58 health(warnable=warming-up): error: Tailscale is starting. Please wait.
+2026/02/16 18:40:58 onPortUpdate(port=44669, network=udp6)
+2026/02/16 18:40:58 onPortUpdate(port=44584, network=udp4)
+2026/02/16 18:40:58 Rebind; defIf="eth0", ips=[10.0.2.29/16 fe80::6245:bdff:febf:583d/64]
+2026/02/16 18:40:58 magicsock: 0 active derp conns
+2026/02/16 18:40:58 monitor: gateway and self IP changed: gw=10.0.0.1 self=10.0.2.29
+2026/02/16 18:40:58 router: somebody (likely systemd-networkd) deleted ip rules; restoring Tailscale's
+2026/02/16 18:41:03 health(warnable=warming-up): ok
+2026/02/16 18:41:28 logtail: dial "log.tailscale.com:443" failed: dial tcp 199.165.136.100:443: i/o timeout (in 30.001s), trying bootstrap...
